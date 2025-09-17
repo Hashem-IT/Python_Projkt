@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<!-- 
+    in Settong static konfigurieren
+    zwei methoden um css abzuholen 
+        -{% load static %} und in link verbinden 
+        -oder href="../static/index.css"
+ -->
+{% load static %}
+<link rel="stylesheet" href="{% static 'index.css'%}">
+
+</head>    
+<body>
+    <div class="container">
+        <h1>Hallo von HTML</h1>
+        <h2>Test</h2>
+
+        <p>Hi von Backend: {{name}}</p>
+        <p>Alter: {{age}}</p>
+        <p>Nationalität: {{na}}</p>
+
+        <form method="POST" action="counter">   
+            <!-- 
+                action zu wo muss code run
+                -braucht CSRF token
+            -->
+            {%csrf_token%}
+
+            <label>Gib mir neuen Namen:</label>
+            <textarea name="text" rows="10" cols="10"></textarea>
+            <input type="submit" value="Absenden"/>
+        </form>
+    </div>
+</body>
+</html>

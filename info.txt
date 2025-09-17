@@ -1,0 +1,67 @@
+# introdaktion und installation
+in CMD
+
+C: \Users\Hashem > mkvirtualenv myapp
+
+zeigt = >  (myapp) C: \Users\Hashem >
+
+(myapp) C: \Users\Hashem > pip install django
+
+(myapp) C: \Users\Hashem > django-admin startproject myproject
+
+(myapp) C: \Users\Hashem > cd myproject
+
+
+deactivate
+    (myapp) C:\Users\Hashem\myproject>deactivate
+
+    C:\Users\Hashem\myproject>if defined _OLD_VIRTUAL_PYTHONPATH (set "PYTHONPATH=" )
+
+workon myapp
+    kommt wieder in vm
+--------------------------------------------------------------
+
+in VS-code terminal 
+
+C:\Users\Hashem\myproject> workon myapp
+
+------------------------------------------------------------------
+
+# URL und django app
+    -django app 
+        (instgram isst main app) messages , fotos und ....  jede sind ist app
+
+    -django projekt
+
+
+wir gehen in vm app => C:\Users\Hashem\myproject>workon myapp
+                        (myapp) C:\Users\Hashem\myproject>
+    
+
+C:\Users\Hashem\myproject>workon myapp
+(myapp) C:\Users\Hashem\myproject>python manage.py startapp myapp
+    gibt und mehere File in projekt
+
+- in models.py  erstellen wir alle database, wie bracuhen kein sql code
+- in views.py steht alle main sachen
+
+konfiguration 
+    erstellen file urls  und fügen code
+
+coding
+    - in views schreib http respons
+
+tamplate
+    -um frontend (html) zu zeigen  
+static
+    -um css zu zeigen
+
+bei models 
+    -neu code nutzung modles 
+    - in setting bei INSTALLED_APPS 'myapp'
+    - und bei cmd schreiben  => C:\Users\Hashem\myproject>python manage.py makemigrations
+                                C:\Users\Hashem\myproject>python manage.py migrate
+
+
+run
+    in CMD : (myapp) C:\Users\Hashem\myproject>python manage.py runserver
