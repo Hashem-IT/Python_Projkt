@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+{% load static %}
+<link rel="stylesheet" href="{% static 'index.css'%}">
+</head>    
+<body>
+    <h1> Login <h1>
+    <p>login hier</p>
+    
+    {% for message in messages %}
+    <h4 class="message4"> {{message}} <h4>
+    {% endfor %}
+
+    <form method="POST" action="login"> 
+        {%csrf_token%}  
+ 
+        <label>Username:</label>
+        <input type="text" name="username"/>
+
+        <label>password:</label>
+        <input type="password" name="password"/>
+
+        <input type="submit"/>
+
+
+    </form>
+        
+</body>
+</html>
+    

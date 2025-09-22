@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register</title>
+{% load static %}
+<link rel="stylesheet" href="{% static 'index.css'%}">
+</head>    
+<body>
+    <h1> Register <h1>
+    <p>regstrieren hier</p>
+    
+    {% for message in messages %}
+    <h4 class="message4"> {{message}} <h4>
+    {% endfor %}
+
+    <form method="POST" action="register"> 
+        {%csrf_token%}  
+ 
+        <label>Username:</label>
+        <input type="text" name="username"/>
+
+        <label>email:</label>
+        <input type="text" name="email"/>
+
+        <label>password:</label>
+        <input type="password" name="password"/>
+
+        <label>Nochmal password:</label>
+        <input type="password" name="password2"/>
+
+        <input type="submit"/>
+
+
+    </form>
+        
+
+    
+
+
+    
+        
+        
+</body>
+</html>
+    

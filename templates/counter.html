@@ -10,7 +10,9 @@
     <h1> Amount <h1>
     <h2> test <h2>
 
-    <p> the amount of words  {{amount}} </p>
+        {%for post in posts%}
+        <p> <a href="{%url 'post' post%}">Post</a> </p>
+        {%endfor%}
 
 
     

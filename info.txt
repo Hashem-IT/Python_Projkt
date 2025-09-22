@@ -62,6 +62,26 @@ bei models
     - und bei cmd schreiben  => C:\Users\Hashem\myproject>python manage.py makemigrations
                                 C:\Users\Hashem\myproject>python manage.py migrate
 
+    => jetzt ist verfügbar  : http://127.0.0.1:8000/admin
+    un user  und passwort   : C:\Users\Hashem\myproject>python manage.py createsuperuser
+
+bei admin.py 
+
+
+dür datenbank
+    postgresql und pgadmin installieren 
+    um webseite mit datenbanke zu binden 
+    und mit pgadmin einen datenbank erstellen  und bei setting database name änderen
+
+    und bei cmd install 2 bib
+    pip install psycopg2
+    pip install pillow
+
+python manage.py migrate
+dann bekommt table in pgadmin 
+
+wenn erstllen neue database soll nur name schreiben und soll auch in setting gleich name schreib
+
 
 run
     in CMD : (myapp) C:\Users\Hashem\myproject>python manage.py runserver

@@ -37,7 +37,14 @@
       <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
         <!-- Uncomment the line below if you also wish to use an image logo -->
         <!-- <img src="{% static 'assets/img/logo.webp' %}" alt=""> -->
-        <h1 class="sitename">Clarity</h1>
+        <h1 class="sitename">Clarity
+
+          {% if user.is_authenticated %}
+           hi {{user.username}}
+          {%endif%}
+    
+
+        </h1>
       </a>
 
       <nav id="navmenu" class="navmenu">
@@ -69,7 +76,16 @@
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
 
-      <a class="btn-getstarted" href="#about">Get Started</a>
+      {% if user.is_authenticated %}
+
+      <a class="btn-getstarted" href="logout">Logout</a>
+
+      {%else%}
+
+      <a class="btn-getstarted" href="login">Login</a>
+
+      {%endif %}
+
 
     </div>
   </header>
@@ -177,6 +193,10 @@
                 </div>
                 <h4>{{feature.name}}<a href="#"></a></h4>
                 <p>{{feature.details}}</p>
+                
+                {% if feature.name == 'Quick'  %}
+                <p>das ist bediungn  wegen quick name</p>
+                {% endif %}
 
                 
 
@@ -216,7 +236,10 @@
       <div class="row gy-4">
         <div class="col-lg-4 col-md-6 footer-about">
           <a href="#" class="logo d-flex align-items-center">
-            <span class="sitename">Clarity</span>
+            <span class="sitename">Clarity
+
+
+            </span>
           </a>
           <div class="footer-contact pt-3">
             <p>A108 Adam Street</p>
